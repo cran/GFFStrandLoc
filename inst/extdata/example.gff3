@@ -1,0 +1,209 @@
+# This output was generated with AUGUSTUS (version 3.5.0).
+# AUGUSTUS is a gene prediction tool written by M. Stanke (mario.stanke@uni-greifswald.de),
+# O. Keller, S. König, L. Gerischer, L. Romoth, Katharina Hoff, Henry Mehlan and Daniel Honsel.
+# Please cite: Mario Stanke, Mark Diekhans, Robert Baertsch, David Haussler (2008),
+# Using native and syntenically mapped cDNA alignments to improve de novo gene finding
+# Bioinformatics 24: 637-644, doi 10.1093/bioinformatics/btn013
+# No extrinsic information on sequences given.
+# Sources of extrinsic information: M RM 
+# Initializing the parameters using config directory /usr/share/augustus/config/ ...
+# rice version. Using default transition matrix.
+# admissible start codons and their probabilities: ATG(1), CTG(0), TTG(0)
+# Looks like GCA_001623345.3_ZS97RS3_genomic.fna is in fasta format.
+# We have hints for 0 sequences and for 0 of the sequences in the input set.
+#
+# ----- prediction on sequence number 1 (length = 44754788, name = CP056052.1) -----
+#
+# Predicted genes for sequence number 1 on both strands
+# start gene g1
+CP056052.1	AUGUSTUS	gene	12586	23190	1	+	.	g1
+CP056052.1	AUGUSTUS	transcript	12586	23190	.	+	.	g1.t1
+CP056052.1	AUGUSTUS	tss	12586	12586	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	12586	12865	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	15934	16196	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	start_codon	16029	16031	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	16197	16936	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	17036	18034	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	18139	19599	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	19683	19773	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	20524	20606	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	20730	20810	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	20900	20986	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	21209	21788	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	21891	22683	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	intron	22768	22853	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	16029	16196	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	16937	17035	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	16937	17035	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	18035	18138	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	18035	18138	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	19600	19682	.	+	1	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	19600	19682	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	19774	20523	.	+	2	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	19774	20523	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	20607	20729	.	+	2	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	20607	20729	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	20811	20899	.	+	2	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	20811	20899	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	20987	21208	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	20987	21208	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	21789	21890	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	21789	21890	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	22684	22767	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	22684	22767	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	CDS	22854	22877	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	exon	22854	23190	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	stop_codon	22875	22877	.	+	0	transcript_id "g1.t1"; gene_id "g1";
+CP056052.1	AUGUSTUS	tts	23190	23190	.	+	.	transcript_id "g1.t1"; gene_id "g1";
+# protein sequence = [MSSAAGQDNGDTAGDYIKWMCGAGGRAGGAMANLQRGVGSLVRDIGDPCLNPSPVKGSKMLKPEKWHTCFDNDGKVIG
+# FRKALKFIVLGGVDPTIRAEVWEFLLGCYALSSTSEYRRKLRAVRRAISTVLKFLQSVLSFESFYTCGTIMEACELAYAVGSKLMDVRTMSKETHIAE
+# EVSTSQQTSQNTAGSLVEDSDYGPGGAQQSQKRESCSKSAELVGFNVHNDTSLYDSSNFIVSSTEVNNCSKDSQDYNDMGEPRYDTETFDDYPSLPVT
+# NFFSTDGVGSNGVDKNHCSFSVPEDRLRHRDERMHSFQINNNIDLIIESNSCSSDVFRASNSDSAIFHSDAYKQDRWLDDNGYNREVIDSLRISDAPE
+# ADFVDGTKSNSVVASKDRVSEWLWTLHRIVVDVVRTDSHLDFYGESRNMARMSDILAVYAWVDPSTGYCQGMSDLLSPFVVLYEDDADAFWCFEMLLR
+# RMRENFQMEGPTGVMKQLQALWKIMEITDVELFEHLSTIGAESLHFAFRMLLVLFRRELSFEESLSMWEVWHLKTHMMWAADFNEDVILHLEENCLEP
+# LLVDMRNDLSCEMFNDNMLKINVKRCVRMAIKLRKKYIYKLLKGGSE]
+# Evidence for and against this transcript:
+# % of transcript supported by hints (any source): 0
+# CDS exons: 0/11
+# CDS introns: 0/10
+# 5'UTR exons and introns: 0/3
+# 3'UTR exons and introns: 0/1
+# hint groups fully obeyed: 26
+#     RM:  26 
+# incompatible hint groups: 1
+#     RM:   1 
+# end gene g1
+###
+# start gene g2
+CP056052.1	AUGUSTUS	gene	23997	24995	1	-	.	g2
+CP056052.1	AUGUSTUS	transcript	23997	24995	.	-	.	g2.t1
+CP056052.1	AUGUSTUS	tts	23997	23997	.	-	.	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	exon	23997	24349	.	-	.	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	stop_codon	24019	24021	.	-	0	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	intron	24350	24485	.	-	.	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	intron	24692	24794	.	-	.	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	CDS	24019	24349	.	-	1	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	CDS	24486	24691	.	-	0	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	exon	24486	24691	.	-	.	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	CDS	24795	24893	.	-	0	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	exon	24795	24995	.	-	.	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	start_codon	24891	24893	.	-	0	transcript_id "g2.t1"; gene_id "g2";
+CP056052.1	AUGUSTUS	tss	24995	24995	.	-	.	transcript_id "g2.t1"; gene_id "g2";
+# protein sequence = [MPMFGRGRVMAEGDEWARHRCIVAPAFSATNLNDMIGVMEETTSKMLGEWSDIVALGHSCIDIEKGVVRNAAEIIAKA
+# SFSIAADDATVFHKAAGDAVPLHARRQEDDDDGPVVWLLLAGNEASAAAERKLTTALALSWTLLMLATHPEWRAAVREEVEEVTGWSGPMDAAAMGKL
+# TKMGCMLNEVLRLYPPSPNVQRPAACDAEVVRGKR]
+# Evidence for and against this transcript:
+# % of transcript supported by hints (any source): 0
+# CDS exons: 0/3
+# CDS introns: 0/2
+# 5'UTR exons and introns: 0/1
+# 3'UTR exons and introns: 0/1
+# hint groups fully obeyed: 0
+# incompatible hint groups: 5
+#     RM:   5 
+# end gene g2
+###
+# start gene g3
+CP056052.1	AUGUSTUS	gene	35716	38590	1	+	.	g3
+CP056052.1	AUGUSTUS	transcript	35716	38590	.	+	.	g3.t1
+CP056052.1	AUGUSTUS	tss	35716	35716	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	exon	35716	36783	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	start_codon	35744	35746	.	+	0	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	intron	36784	36875	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	intron	37242	37328	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	intron	37408	37938	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	CDS	35744	36783	.	+	0	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	CDS	36876	37241	.	+	1	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	exon	36876	37241	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	CDS	37329	37407	.	+	1	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	exon	37329	37407	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	CDS	37939	38145	.	+	0	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	exon	37939	38590	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	stop_codon	38143	38145	.	+	0	transcript_id "g3.t1"; gene_id "g3";
+CP056052.1	AUGUSTUS	tts	38590	38590	.	+	.	transcript_id "g3.t1"; gene_id "g3";
+# protein sequence = [MDSIRRRSAGGILGILFLVLLRWAGAGDPYAYYEWEVSYVWGAPLGGVKKQEAIGINGQLPGPALNVTTNWNLVVNVR
+# NGLDEPLLLTWHGVQQRKSPWQDGVGGTNCGIPPGWNWTYQFQVKDQVGSFFYAPSTALHRAAGGYGAITINNRDVIPLPFPLPDGGDITLFLADWYA
+# RDHRALRRALDAGDPLGPPDGVLINALGPYRYNDTLVPPGVTYERINVDPGRTYRLRVHNVGVATSLNFRIQGHNLLLVEAEGSYTSQQNYTNMDIHV
+# GQSYSFLLTMDQNASTDYYVVASARFVPDADKLTGVAILHYSNSQGPPSGPLPDAPDDQYDTAFSINQARSIRWNVTASGARPNPQGSFHYGDITVTD
+# VYLLQSMPPELIDGQMRATLNGISYIAPSTPLMLAQLFNVPGVYKLDFPNRPMNRLPKLDTSIINGTYKGFMEIIFQNNATSVQSYHLDGYAFFVVGM
+# DYGLWTDNSRGTYNKWDGVARSTIQVFPGAWTAVLVFLDNAGIWNLRVENLDAWYLGQEVYISVVNPEDSSNKTVLPLPDNAIFCGALSSLQK]
+# Evidence for and against this transcript:
+# % of transcript supported by hints (any source): 0
+# CDS exons: 0/4
+# CDS introns: 0/3
+# 5'UTR exons and introns: 0/1
+# 3'UTR exons and introns: 0/1
+# hint groups fully obeyed: 0
+# incompatible hint groups: 5
+#     RM:   5 
+# end gene g3
+###
+# start gene g4
+CP056052.1	AUGUSTUS	gene	39556	51520	1	+	.	g4
+CP056052.1	AUGUSTUS	transcript	39556	51520	.	+	.	g4.t1
+CP056052.1	AUGUSTUS	tss	39556	39556	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	39556	39946	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	start_codon	39590	39592	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	39947	40352	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	40445	40527	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	41229	41470	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	41542	41936	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	42027	42110	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	42296	45832	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	46055	46413	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	46454	46609	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	46843	46956	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	47029	47486	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	47573	48440	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	48516	48881	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	49373	50192	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	50295	50371	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	50644	51034	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	intron	51239	51309	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	39590	39946	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	40353	40444	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	40353	40444	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	40528	41228	.	+	1	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	40528	41228	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	41471	41541	.	+	2	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	41471	41541	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	41937	42026	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	41937	42026	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	42111	42295	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	42111	42295	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	45833	46054	.	+	1	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	45833	46054	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	46414	46453	.	+	1	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	46414	46453	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	46610	46842	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	46610	46842	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	46957	47028	.	+	1	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	46957	47028	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	47487	47572	.	+	1	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	47487	47572	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	48441	48515	.	+	2	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	48441	48515	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	48882	49372	.	+	2	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	48882	49372	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	50193	50294	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	50193	50294	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	50372	50643	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	50372	50643	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	51035	51238	.	+	1	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	51035	51238	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	CDS	51310	51364	.	+	1	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	exon	51310	51520	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	stop_codon	51362	51364	.	+	0	transcript_id "g4.t1"; gene_id "g4";
+CP056052.1	AUGUSTUS	tts	51520	51520	.	+	.	transcript_id "g4.t1"; gene_id "g4";
+# protein sequence = [MFASNATLCACEPGFYLSAAINGTCLGLPDGGWQVGSVGASRNQSFYFLTPVLSLDVVRRLTQSQALLLEATIAALLS
+# WLAFCAFARFTGHDPTGNKRLFRARFWVSRLDCIYDTTHWADDQQVLRKRKTELGGTCSVASLILFVGLVTVLLYQAIQRRNIEVHRVKPANAPDLLS
+# FVNDIEFHITTISSMSCSQLVAPSTIAMGTPGSMDFRLLPLSTLLTYNCQNTSQGPSVSLKCNGCRIPPRDHYVSWQFIDLPRQPAAAVGFQFNLTAK
+# QHGDDKHVSSVSGTINSDNFTDDKLKTFRGRDSNVLKIQLFPQTYINHHNLKLLQPLVQDFTQGSTFSNVRNLNASLQNPMDGIINTTLYISYLSNYI
+# VEISNENVLGPVSILASIGGLYAFSVAIFLCLMAQCEARIKKLRDEDSRMLKILRKRRAQQNWDKVRKFVMYTWGPSNLDPSDRSGKWPESSVMDSLH
+# GSFHKKRKPIRRATSNGNKPKRNPADAVKEESKRVNTSRATAPSLTCPCSPLSPAADPPLLLTAPASAHPKPSTTTPHPCSPAHPAHQRTRLGSACRF
+# SLPCSCYAIAISLLQDYHVEELASLIKDNLYSKHLVLSTEETLVGILQNQYHNSDDDEDEDDIVAAYRGTNRNILELQPASSYQRLLLHRLADIYGFV
+# HESVGEGEDRHLVLQRCPETAIPPVLVSDVLWEYDNKDTSTSVVVKRKDTDLEEAWKEDAQENISAEISHLKNDADLKALQKSVAPPALSLKEREAAY
+# RAARERIFSAHDAKGNGTAVAKPRHVPAVAQRMIAHALGKKVESPTETAAVKNGKGKEPAESSRNKLNPRTAGGKEDSRYVENGRMRLHTGNPCKQSW
+# RTSYSRAASSVSPDELKREQVGAAKRMFVHALGLPGVEGSDGPPPPLHPRSAAMAVVEQPQQQVVKLFNCWSFEDVQVNDISLADYLAVSSTKHATYL
+# PHTAGRYSAKRFRKAQCPLVERLTNSLMMHGRNNGKKIMAVRIVKHAMEIIHLLTDANPIQVIVDAIINSGPREDATRIGSAGAVRRQAVDISPLRRV
+# NQAIYLLTTGARESAFRNIKTIAECLADELINAAKGSSNSYAIKKKDEIERVAKANR]

@@ -1,0 +1,5 @@
+fc28750d7b0a3f7b59eb602d9a08dab1 *DESCRIPTION
+937c8ad9437dd201eda8a16f52cf1b85 *NAMESPACE
+dc49172cab0be5970bad31ae4d5ff82f *R/GFF.R
+a156c5055c2faa176d2063877fe68c8a *inst/extdata/example.gff3
+7e6039a84bd08344476e9ee4bf23aed7 *man/GFFStrandLoc.Rd
